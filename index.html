@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fietsverhuur Klaas Baas – Utrecht</title>
+  <meta name="description" content="Echte Hollandse stadsfietsen huren in hartje Utrecht. Per dag, week of maand. Snel reserveren, transparante prijzen." />
+
+
+
+  
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">
+        <span class="logo">🚲</span>
+        <strong>Fietsverhuur Klaas Baas</strong>
+        <span class="badge">Utrecht</span>
+      </div>
+      <div class="nav-links">
+        <a href="#prijzen">Prijzen</a>
+        <a href="#boeken">Boeken</a>
+        <a href="#hoe-het-werkt">Hoe het werkt</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-contact">
+        📞 <a href="tel:+316-24418490">+31 6 2441 8490</a>
+      </div>
+    </nav>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1>Echte Hollandse stadsfietsen,<br><span class="accent">verhuur in hartje Utrecht</span></h1>
+        <p>We knappen zelf degelijke stadsfietsen op. Huur per dag, week of maand. Ophalen nabij Binnenstad, Utrecht.</p>
+        <div class="chips">
+          <span class="chip">🔧 Zelf opgeknapt</span>
+          <span class="chip">🔒 2 sloten & verlichting</span>
+          <span class="chip">📍 Lombok / Jan Pieterszooncoenstraat, Utrecht</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#boeken">Reserveer direct</a>
+          <a class="btn" href="#hoe-het-werkt">Hoe het werkt</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card">
+          <div class="card-header">
+            <h3>💡 Snel een prijsindicatie</h3>
+            <p>Vul je data in en zie meteen de prijs.</p>
+          </div>
+          <div class="card-body">
+            <form id="quick-calc" onsubmit="return false">
+              <div class="grid">
+                <label>Startdatum
+                  <input type="date" id="start" required>
+                </label>
+                <label>Einddatum
+                  <input type="date" id="end" required>
+                </label>
+                <label>Aantal fietsen
+                  <input type="number" id="aantal" min="1" value="2" required>
+                </label>
+                <label>Tarief
+                  <select id="tarief">
+                    <option value="dag">Dag</option>
+                    <option value="week">Week</option>
+                    <option value="maand">Maand</option>
+                  </select>
+                </label>
+              </div>
+              <div class="summary">
+                <div><small id="summary-line">0 dag(en) • 0 fiets(en) • tarief: dag</small></div>
+                <div class="total"><span>Totaal</span><strong id="total">€ 0,00</strong></div>
+                <div class="deposit"><small>Borg: <span id="borg">€ 0,00</span> (terug bij onbeschadigde inlevering)</small></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="prijzen" class="section">
+      <div class="container">
+        <h2>Transparante prijzen</h2>
+        <p>Alle prijzen per fiets. Kettingslot & ringslot inbegrepen.</p>
+        <div class="cards three">
+          <div class="card">
+            <div class="card-header">
+              <h3>Dag</h3>
+              <p>Flexibel en snel</p>
+            </div>
+            <div class="price">€ 12</div>
+            <ul class="list">
+              <li>Hollandse stadsfiets (opa/oma)</li>
+              <li>Verlichting, bel, 2 sloten</li>
+              <li>Basis pechhulp binnen Utrecht</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h3>Week</h3>
+              <p>Ideaal voor stadsbezoek</p>
+            </div>
+            <div class="price">€ 50</div>
+            <ul class="list">
+              <li>Hollandse stadsfiets (opa/oma)</li>
+              <li>Verlichting, bel, 2 sloten</li>
+              <li>Basis pechhulp binnen Utrecht</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h3>Maand</h3>
+              <p>Voordelig voor langer gebruik</p>
+            </div>
+            <div class="price">€ 120</div>
+            <ul class="list">
+              <li>Hollandse stadsfiets (opa/oma)</li>
+              <li>Verlichting, bel, 2 sloten</li>
+              <li>Basis pechhulp binnen Utrecht</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="boeken" class="section alt">
+      <div class="container">
+        <h2>Reserveren</h2>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Gegevens</h3>
+              <p>We bevestigen altijd nog even per mail of WhatsApp.</p>
+            </div>
+            <div class="card-body">
+              <form id="reserve-form">
+                <label>Naam
+                  <input type="text" id="naam" placeholder="Voor- en achternaam" required>
+                </label>
+                <label>E-mail
+                  <input type="email" id="email" placeholder="rmijnheer@gmail.com" required>
+                </label>
+                <label>Telefoon (handig voor afstemming)
+                  <input type="text" id="telefoon" placeholder="06…" >
+                </label>
+                <label>Snelle afhaal (we zetten de fietsen klaar)
+                  <input type="checkbox" id="snelleAfhaal" checked> Ja, graag klaarzetten op afspraak
+                </label>
+                <div class="grid">
+                  <label>Startdatum
+                    <input type="date" id="start2" required>
+                  </label>
+                  <label>Einddatum
+                    <input type="date" id="end2" required>
+                  </label>
+                </div>
+                <div class="grid">
+                  <label>Aantal fietsen
+                    <input type="number" id="aantal2" min="1" value="2" required>
+                  </label>
+                  <label>Tarief
+                    <select id="tarief2">
+                      <option value="dag">Dag</option>
+                      <option value="week">Week</option>
+                      <option value="maand">Maand</option>
+                    </select>
+                  </label>
+                </div>
+                <label>Opmerkingen
+                  <textarea id="opmerkingen" rows="4" placeholder="Bijv. framemaat ~57cm, voorkeur tijdstip"></textarea>
+                </label>
+                <label class="terms"><input type="checkbox" id="akkoord" required> Ik ga akkoord met de <a href="#voorwaarden">huurvoorwaarden</a>.</label>
+                <div class="summary small">
+                  <div><small id="summary-line-2">0 dag(en) • 0 fiets(en) • tarief: dag</small></div>
+                  <div class="total"><span>Totaal huur</span><strong id="total-2">€ 0,00</strong></div>
+                  <div class="deposit"><small>Borg bij afhalen: <span id="borg-2">€ 0,00</span></small></div>
+                </div>
+                <button class="btn primary block" type="submit">Voorlopig reserveren</button>
+                <p class="hint">Na verzenden krijg je een bevestiging op e-mail. We stemmen daarna af voor afhalen.</p>
+              </form>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h3>Openingstijden & locatie</h3>
+              <p>Afhalen in overleg; vaak dezelfde dag mogelijk.</p>
+            </div>
+            <div class="card-body">
+              <p>📍 Lombok/ Jan Pieterszooncoenstraat 40, Utrecht</p>
+              <p>🕘 Ma–Zo op aanvraag.</p>
+              <p>📞 <a href="tel:+316">+31 6 1234 5678</a></p>
+              <p>✉️ <a href="mailto:rmijnheer@gmail.com">rmijnheer@gmail.com</a></p>
+              <div class="map">
+                <iframe title="Kaart Utrecht centrum" src="https://www.google.com/maps?q=Jan+Pieterszoon+Coenstraat%40%40Utrecht&output=embed" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hoe-het-werkt" class="section">
+      <div class="container">
+        <h2>Hoe het werkt</h2>
+        <div class="cards three">
+          <div class="card">
+            <div class="card-header"><h3>1. Boek online</h3></div>
+            <div class="card-body">Kies je data, aantal en laat je contact achter. Je krijgt direct een prijs en referentie.</div>
+          </div>
+          <div class="card">
+            <div class="card-header"><h3>2. Bevestiging & afhaal</h3></div>
+            <div class="card-body">We stemmen per app/mail af. Ophalen in Lombok, Utrecht. Neem legitimatie mee en borg per fiets.</div>
+          </div>
+          <div class="card">
+            <div class="card-header"><h3>3. Fietsen & inleveren</h3></div>
+            <div class="card-body">Veel plezier! Lever in op het afgesproken tijdstip/plek; borg retour bij oké-check.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="container">
+        <h2>Veelgestelde vragen</h2>
+        <div class="grid-2">
+          <div class="card"><div class="card-header"><h3>Wat voor fietsen zijn het?</h3></div><div class="card-body">Stevige, opgeknapte Hollandse stadsfietsen (opa/omafietsen) met terugtraprem, soms 3 versnellingen, en verlichting.</div></div>
+          <div class="card"><div class="card-header"><h3>Welke framematen hebben jullie?</h3></div><div class="card-body">Meestal 53–61 cm. Zet je voorkeur in de opmerkingen; we regelen iets passends.</div></div>
+          <div class="card"><div class="card-header"><h3>Hoe werkt de borg?</h3></div><div class="card-body">€ 150 per fiets. Contant of via Tikkie bij afhalen. Bij schade of verlies verrekenen we dit eerlijk in overleg.</div></div>
+          <div class="card"><div class="card-header"><h3>Wat bij pech?</h3></div><div class="card-body">Binnen Utrecht proberen we je dezelfde dag te helpen of om te ruilen. Bel of app ons even.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="voorwaarden" class="section">
+      <div class="container">
+        <h2>Korte huurvoorwaarden</h2>
+        <ul class="list bullets">
+          <li>Geldige legitimatie tonen bij afhalen (kopie niet nodig).</li>
+          <li>Borg € 150 per fiets; wordt teruggegeven bij schadevrij inleveren.</li>
+          <li>Bij diefstal altijd aangifte doen; eigen risico ter waarde borg fiets.</li>
+          <li>Je bent verantwoordelijk als huurder voor correcte afsluiting (2 sloten).</li>
+          <li>Rijden binnen Nederland; geen wedstrijden of stunts 😉.</li>
+          <li>Kleine gebruiksschade (bandenspanning, lampje) rekenen we niet moeilijk over.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand"><span class="logo">🚲</span><strong>Fietsverhuur Klaas Baas</strong></div>
+        <p>Lombok, Utrecht • Jan Pieterszoon Coenstraat 40, Utrecht</p>
+      </div>
+      <div class="contact">
+        <div>📞 <a href=tel:+316-24418490">+31 6 2441 8490</a></div>
+        <div>✉️ <a href="mailto:rmijnheer@gmail.com">rmijnheer@gmail.com</a></div>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Fietsverhuur Klaas Baas. Alle rechten voorbehouden.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
